@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p /Users/ruby/Desktop/copypaste/Sources /Users/ruby/Desktop/copypaste/Resources && ls /Users/ruby/Desktop/copypaste/)",
+      "Bash(make build *)",
+      "Bash(ls /Library/Developer/CommandLineTools/usr/include/swift/*.modulemap 2>/dev/null)",
+      "Read(//Library/Developer/CommandLineTools/usr/include/swift/**)",
+      "Bash(xcrun swiftc *)",
+      "Bash(swift build *)"
+    ],
+    "additionalDirectories": [
+      "/Users/ruby/Desktop/copypaste"
+    ]
+  }
+}
